@@ -1,12 +1,13 @@
-# Switch
+# samuelchrisdian.github.io
 
-A landing page template.
+Personal website of Samuel Chrisdian, fullstack developer and systems analyst.
+Live at https://samuelchrisdian.github.io/
 
-* [Getting started](#getting-started)
+The site is a single static page with no build step:
 
-## Getting started
-* First, ensure that node.js & npm are both installed. If not, choose your OS and installation method from [this page](https://nodejs.org/en/download/package-manager/) and follow the instructions.
-* Next, use your command line to enter your project directory.
-* This template comes with a ready-to-use package file called `package-sample.json`. You just need to rename it to `package.json`, then run `npm install` to install all of the dependencies into your project.
+- `index.html`: page markup, styles and the WebGL hero animation (plain JavaScript, no dependencies)
+- `assets/samuel.webp`, `assets/samuel.jpg`: profile photo
+- `assets/CV_Samuel_Chrisdian.pdf`: downloadable CV
+- `assets/favicon.svg`: site icon
 
-You're ready to go! Run any task by typing `npm run task` (where "task" is the name of the task in the `"scripts"` object). The most useful task for rapid development is `watch`. It will start a new server, open up a browser and watch for any SCSS or JS changes in the `src` directory; once it compiles those changes, the browser will automatically inject the changed file(s)!
+To preview locally, open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
